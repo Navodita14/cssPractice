@@ -1,0 +1,124 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 98vh;
+}
+
+#card {
+  /* border: 2px black solid; */
+  height: 400px;
+  width: 600px;
+  box-shadow: 0 0 15px gray;
+  border-radius: 6px;
+  /* Add display flex to arrange children vertically */
+  display: flex; 
+  flex-direction: column;
+}
+
+#top {
+  /* border: 2px red solid; */
+  background-color: white;
+  width: 100%;
+  height: 45%;
+  padding: 20px;
+  margin: 0;
+}
+
+#bottom {
+  /* border: 2px yellow solid; */
+  width: 100%;
+  display: flex;
+  height: 55%;
+}
+
+#left {
+  /* border: 2px green solid; */
+  /* display: inline-block is not needed inside a flex container */
+  width: 50%;
+  height: 100%;
+  background-color: cadetblue;
+  padding: 20px;
+  margin-bottom: 20px;
+   color: white;
+}
+
+#right {
+  /* border: 2px green solid; */
+  /* display: inline-block is not needed inside a flex container */
+  width: 50%;
+  height: 100%;
+  background-color: aquamarine;
+  padding: 20px;
+}
+
+#top h2 {
+  color: cadetblue;
+  margin-bottom: 20px;
+}
+
+#top h4 {
+  color: yellowgreen;
+  margin-bottom: 10px;
+}
+
+#top p {
+  color: gray;
+}
+
+button {
+  color: white;
+  background-color: yellowgreen;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 5px;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: yellowgreen;
+  transform: scale(1.05);
+}
+
+#price {
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+#left h4 {
+  margin-bottom: 25px;
+}
+
+#left p {
+  font-size: 0.8rem;
+  margin-bottom: 40px;
+}
+
+#price-frequency,
+#price {
+  display: inline-block;
+}
+
+#price-frequency {
+  position: relative;
+  top: -3px;
+  font-size: 0.8rem;
+  opacity: 0.7;
+  margin-left: 5px;
+}
+
+#price-container {
+  margin-bottom: 10px;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
